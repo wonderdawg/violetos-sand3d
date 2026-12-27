@@ -1,0 +1,21 @@
+{
+  "game": "sandwake",
+  "package": "sand3d",
+  "title": "Sandwake 3D",
+  "repository": "wonderdawg/violetos-sand3d",
+  "tag": "v1.0.0",
+  "status": "phone-release",
+  "original_package": "sandwake",
+  "source_revision": "544bd8f33eadb3fa1442bc6d125c3098131b62c1",
+  "gpu_program_sha256": "5eead9090ed31ed3047b31f7689a22d6604880971abba44856ea90f063bac324",
+  "phone_requires": "VioletOS 22 compatible GPU runtime and public games trust key",
+  "mac_eligible": false,
+  "content_rights": "Published with permission. The tools license does not cover the original game content.",
+  "artifact": {
+    "name": "sand3d-aarch64.vbdl",
+    "bytes": 1179648,
+    "sha256": "17ad85501a05d094181092b735f27e96c03aa73cc65c37a5ca9eb63b8afafa95",
+    "executable_sha256": "15fb03b8837debb6332bb29240b5726895369e9c17a77542176348ff24f32c0a",
+    "verified": "source recording, second capture, public GPU signature, decoder, AArch64 loader"
+  }
+}

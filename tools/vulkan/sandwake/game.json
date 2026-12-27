@@ -1,0 +1,79 @@
+{
+  "name": "Sandwake 3D",
+  "id": "sand3d",
+  "prepare": "prepare.py",
+  "full_screen": true,
+  "large_visibility": true,
+  "assets": [
+    "../game-kit/LICENSE-musl.txt"
+  ],
+  "caps": [
+    "caps: audio-out"
+  ],
+  "flags": [
+    "-Wno-unused-function",
+    "-Wno-unused-variable",
+    "-ffp-contract=off"
+  ],
+  "sources": [
+    "regions.c"
+  ],
+  "passes": [
+    "passes.c"
+  ],
+  "shaders": [
+    "ground.vert",
+    "ground.frag",
+    "rocks.vert",
+    "rocks.frag",
+    "things.vert",
+    "tubes.vert",
+    "flat.frag",
+    "cape.vert",
+    "cape.frag",
+    "worm.vert",
+    "worm.frag",
+    "puffs.vert",
+    "puffs.frag",
+    "marks.vert",
+    "marks.frag",
+    "sky.vert",
+    "strip.vert",
+    "ridge.frag",
+    "shade.vert",
+    "shadow.frag",
+    "plume.frag",
+    "edges.frag",
+    "ink.frag",
+    "open.frag",
+    "plain.frag",
+    "motes.vert",
+    "motes.frag",
+    "tiles.vert",
+    "tiles.frag"
+  ],
+  "game": [
+    "sim.c",
+    "touch.c",
+    "scene.c"
+  ],
+  "host": [
+    "test.c",
+    "tall.c"
+  ],
+  "phone": [
+    "app.c"
+  ],
+  "vendor": [
+    {
+      "files": [
+        "gen:sand_*.c"
+      ],
+      "flags": [
+        "-w",
+        "-ffp-contract=off",
+        "-fno-strict-aliasing"
+      ]
+    }
+  ]
+}

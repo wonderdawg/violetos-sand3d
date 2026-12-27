@@ -1,0 +1,24 @@
+{
+  "profile": "development-only tiled recording",
+  "program_bytes": 260656,
+  "program_sha256": "a83272b57f607a572faedc6ad34e735fbd208986d9877c2188f41c59d36553ff",
+  "limit_bytes": 262144,
+  "arena_bytes": 38912000,
+  "shader_memory_bytes": 262144,
+  "command_buffers": [
+    16380,
+    11772,
+    16384,
+    884,
+    40
+  ],
+  "recordings": 6,
+  "visibility_stream": [
+    1130496
+  ],
+  "recorder_sha256": "639f314e1008d11c79fdbdaedddc92e0695634ca277d27d4d8a118da4d9130fe",
+  "driver_sha256": "3d3b687b7b369334bf065eaa2ea68a300efdbf19993e5ce9286d23aed3d1e659",
+  "fixed_sha256": "1b9be20024992c9faa859b812c38eda0991d8fbd02975b42d6553ef26fb1111f",
+  "verified_on_phone": false,
+  "large_visibility": true
+}
